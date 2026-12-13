@@ -1,0 +1,10 @@
+# raw data: link to Kaggle in the README instead
+data/
+*.csv
+
+# notebook and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+
+# secrets
+.env
