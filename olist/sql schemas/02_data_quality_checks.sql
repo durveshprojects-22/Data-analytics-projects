@@ -102,14 +102,14 @@ SELECT COUNT(*) AS orders_without_review
 FROM orders o
 LEFT JOIN order_reviews r ON r.order_id = o.order_id
 WHERE r.order_id IS NULL;
--- Result: (fill in)
+-- Result: (768)
 
 -- 14. Zero-value payments by type
 SELECT payment_type, COUNT(*) AS zero_value_rows
 FROM order_payments
 WHERE payment_value = 0
 GROUP BY payment_type;
--- Result: (fill in)
+-- Result: [not_defined	3 | voucher	6 (9 rows in total)]
 
 -- DATA FIX: add the two missing category translations (rerunnable)
 INSERT IGNORE INTO category_translation
